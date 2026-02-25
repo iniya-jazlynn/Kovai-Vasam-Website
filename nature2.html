@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature & Wildlife in Coimbatore</title>
+
+    <style>
+        /* Navbar */
+        .navbar{
+            background-color: #2c5530;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo{
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav-links{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+
+        .nav-links a:hover{
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h2{
+            text-align: center;
+            color: #2c5530;
+            margin: 40px 0;
+        }
+
+        /* Cards Grid */
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 40px 40px;
+        }
+
+        /* Card */
+        .card{
+            background-color: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            animation: fadeUp 1s ease;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3{
+            color: #2c5530;
+            margin-bottom: 10px;
+        }
+
+        .card p{
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeUp{
+            from{
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="logo">KOVAI VASAM</div>
+    <ul class="nav-links">
+        <li><a href="#waterfalls">Waterfalls</a></li>
+        <li><a href="#forests">Forests & Wildlife</a></li>
+        <li><a href="#hillstations">Hill Stations</a></li>
+        <li><a href="tour.html">Back to Home</a></li>
+    </ul>
+</nav>
+
+<!-- Waterfalls -->
+<section id="waterfalls and Dams">
+    <h2>Waterfalls</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="images/nature/siruvani.jpeg" alt="Siruvani Waterfalls">
+            <h3>Siruvani Waterfalls</h3>
+            <p>Surrounded by dense forests.</p>
+            <p>Famous for the sweetest water.</p>
+            <p>A refreshing escape.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/monley.jpg" alt="Monkey Falls">
+            <h3>Monkey Falls</h3>
+            <p>Popular roadside waterfall.</p>
+            <p>Great for photography.</p>
+            <p>Beautiful during monsoon.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/Vaidehi.webp" alt="Vaidehi Waterfalls">
+            <h3>Vaidehi Waterfalls</h3>
+            <p>A hidden forest waterfall.</p>
+            <p>Less crowded and peaceful.</p>
+            <p>Perfect for adventure lovers.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/aliyar.jpg" alt="Aliyar Dam">
+            <h3>Aliyar Dam</h3>
+            <p>A scenic dam located between Coimbatore and Valparai.</p>
+            <p>Surrounded by hills, gardens, and calm waters.</p>
+            <p>A family-friendly picnic spot.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/kodiveri.jpg" alt="Kodiveri Dam">
+            <h3>Kodiveri Dam</h3>
+            <p>A scenic dam surrounded by rocks and greenery.</p>
+            <p>Popular for bathing and picnics.</p>
+            <p>A peaceful countryside spot.</p>
+        </div>
+        <div class="card">
+            <img src="images/nature/baralikadu.jpg" alt="Baralikadu">
+            <h3>Baralikadu</h3>
+            <p>A serene tribal village near the Western Ghats.</p>
+            <p>Known for eco-tourism and village life.</p>
+            <p>Offers a unique cultural experience.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Forests & Wildlife -->
+<section id="forests">
+    <h2>Forests & Wildlife</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="images/nature/Annamalai.jpg" alt="Anamalai Tiger Reserve">
+            <h3>Anamalai Tiger Reserve</h3>
+            <p>Rich in wildlife and biodiversity.</p>
+            <p>Home to tigers and elephants.</p>
+            <p>Ideal for nature lovers.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/Topslip tiger forest.webp" alt="Topslip Tiger Forest">
+            <h3>Topslip Tiger Forest</h3>
+            <p>Part of Anamalai Reserve.</p>
+            <p>Known for forest safaris.</p>
+            <p>Eco-tourism destination.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/salem ali sancury.jpg" alt="Salim Ali Bird Sanctuary">
+            <h3>Salim Ali Bird Sanctuary</h3>
+            <p>Paradise for bird watchers.</p>
+            <p>Migratory and native birds.</p>
+            <p>Peaceful and educational.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Hill Stations & Scenic Places -->
+<section id="hillstations">
+    <h2>Hill Stations & Scenic Places</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="images/nature/valparai.jpg" alt="Valparai">
+            <h3>Valparai</h3>
+            <p>Hill station with tea plantations.</p>
+            <p>Cool climate and misty views.</p>
+            <p>Nature lovers’ paradise.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/Velliangiri.webp" alt="Vellingiri Hills">
+            <h3>Vellingiri Hills</h3>
+            <p>Known as South Kailash.</p>
+            <p>Sacred trekking destination.</p>
+            <p>Spiritual + adventure.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/nature/anaikatti.png" alt="Anaikatti">
+            <h3>Anaikatti</h3>
+            <p>Quiet hill region.</p>
+            <p>Tribal culture and resorts.</p>
+            <p>Perfect for relaxation.</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Vegetarian Restaurants in Coimbatore</title>
+
+    <style>
+        /* Navbar */
+        .navbar{
+            background-color: #2c5530;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo{
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav-links{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+
+        .nav-links a:hover{
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h2{
+            text-align: center;
+            color: #2c5530;
+            margin: 40px 0;
+        }
+
+        /* Cards Grid */
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 40px 40px;
+        }
+
+        /* Card */
+        .card{
+            background-color: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            animation: fadeUp 1s ease;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3{
+            color: #2c5530;
+            margin-bottom: 10px;
+            font-size: 17px;
+        }
+
+        .card p{
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeUp{
+            from{
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="logo">KOVAI VASAM</div>
+    <ul class="nav-links">
+        <li><a href="tour.html">Back to Home</a></li>
+    </ul>
+</nav>
+
+<!-- Non-Vegetarian Restaurants -->
+<section id="nonveg">
+    <h2>Non-Vegetarian Restaurants in Coimbatore</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images/non veg ho/val.jpg" alt="Valarmathi Mess">
+            <h3>Valarmathi Mess</h3>
+            <p>Traditional Tamil non-veg meals.</p>
+            <p>Spicy gravies & hearty portions.</p>
+            <p>Local favorite.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/hmr.jpg" alt="HMR">
+            <h3>HMR</h3>
+            <p>South Indian non-veg dishes.</p>
+            <p>Bold flavors.</p>
+            <p>Popular for lunch.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/hari.jpg" alt="Haribhavanam SKP">
+            <h3>Haribhavanam – SKP</h3>
+            <p>Kongu-style biryani.</p>
+            <p>Rich aroma.</p>
+            <p>Must-try.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/amayi.jpg" alt="Ammayi Veedu">
+            <h3>Ammayi Veedu Pot Cook</h3>
+            <p>Clay pot cooking.</p>
+            <p>Homestyle flavors.</p>
+            <p>Unique experience.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/kana.jpg" alt="Hotel Kannappa">
+            <h3>Hotel Kannappa</h3>
+            <p>Classic non-veg restaurant.</p>
+            <p>Chicken & mutton dishes.</p>
+            <p>Legacy eatery.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/coco.avif" alt="Cock Ra Co">
+            <h3>Cock Ra Co</h3>
+            <p>Modern non-veg cuisine.</p>
+            <p>Stylish ambience.</p>
+            <p>Youth favorite.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/mugal.jpg" alt="Hotel New Mugals">
+            <h3>Hotel New Mugals</h3>
+            <p>Mughlai-style biryani.</p>
+            <p>Rich spices.</p>
+            <p>Classic choice.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/kuppana.jpg" alt="Junior Kuppanna">
+            <h3>Junior Kuppanna</h3>
+            <p>Kongu-style non-veg.</p>
+            <p>Mutton biryani special.</p>
+            <p>Family-friendly.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/subbu.avif" alt="Sree Subbu Mess">
+            <h3>Sree Subbu Mess</h3>
+            <p>Homestyle meals.</p>
+            <p>Affordable.</p>
+            <p>Regulars’ favorite.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/ss.webp" alt="SS Hyderabad">
+            <h3>SS Hyderabad</h3>
+            <p>Hyderabadi biryani.</p>
+            <p>Strong spices.</p>
+            <p>Biryani hotspot.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/street.avif" alt="Street Arabiya">
+            <h3>Street Arabiya – Podanur</h3>
+            <p>Arabian dishes.</p>
+            <p>Shawarmas.</p>
+            <p>Always buzzing.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/naha.avif" alt="Nadhi Kuzhi Mandi">
+            <h3>Nadhi Kuzhi Mandi</h3>
+            <p>Arabic-style mandi.</p>
+            <p>Juicy meat.</p>
+            <p>Trending favorite.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/per.webp" alt="Persian Qureshi Mandi">
+            <h3>Persian Qureshi Mandi</h3>
+            <p>Middle Eastern flavors.</p>
+            <p>Mandi platters.</p>
+            <p>Group dining.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/bar.jpg" alt="Barbeque Nation">
+            <h3>Barbeque Nation</h3>
+            <p>Live grill buffet.</p>
+            <p>Starters & desserts.</p>
+            <p>Celebration spot.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/thalai.webp" alt="Dindigul Thalappakatti">
+            <h3>Dindigul Thalappakatti</h3>
+            <p>Seeraga samba biryani.</p>
+            <p>Distinct aroma.</p>
+            <p>Iconic brand.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/non veg ho/livi.avif" alt="The Living Room">
+            <h3>The Living Room</h3>
+            <p>Premium ambience.</p>
+            <p>Global cuisine.</p>
+            <p>Fine dining.</p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
